@@ -26,9 +26,21 @@ The Database server is prepared as Docker container. Super administrator input d
 >
 > **Password**: <2019!Pass>
 
-### Launch and stop
+### Build
 
-Using Docker and Docker Compose to launch the DB server container:
+Using Docker and Docker Compose to build the DB server container:
+
+```console
+# with cache
+user@host:CarWashSystem$ docker-compose build
+
+# without cache
+user@host:CarWashSystem$ docker-compose build --no-cache
+```
+
+### Launch
+
+To launch the container:
 
 ```console
 # with output
@@ -41,6 +53,8 @@ user@host:CarWashSystem$ docker-compose up
 # without output
 user@host:CarWashSystem$ docker-compose up -d
 ```
+
+### Stop
 
 To stop the DB server container (to do that if you will not use the container):
 
