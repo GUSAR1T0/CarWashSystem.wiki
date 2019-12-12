@@ -2,9 +2,9 @@ Welcome to the CarWashSystem wiki!
 
 ## Environment
 
-- **Server**: .NET Core 3.0 + C# 8.0 (_the app can work with MSSQL 2017_)
+- **Server**: .NET Core 3.1 + C# 8.0 (_the app can work with MSSQL 2017_)
 - **Web**: NodeJS 12
-- **Mobile**: Xcode 11.2 + iOS 13.2 + Swift 5.1
+- **Mobile**: Xcode 11.3 + iOS 13.3 + Swift 5.1
 
 ## Colors
 
